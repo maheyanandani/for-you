@@ -1,0 +1,23 @@
+*{
+  background-color: #0B0F19;
+}
+h1{
+  color: white;
+  text-align: center;
+}
+h2{
+  color: #8B5CF6;
+}
+h3{
+  color: #94A3B8;
+  background-color: #172033;
+}
+img{
+  height: 450px;
+  width:450px;
+}
+.img{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
